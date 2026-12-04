@@ -43,7 +43,12 @@ class BankAccount:
         
 
     def get_balance(self) -> float:
-        return(self.balance)
+        return self.balance
         """Return the current balance."""
         # TODO (Commit 3): Return balance1
 
+BankAccount1 = BankAccount('jade',1000)
+print(BankAccount1.get_balance())
+BankAccount1.deposit(1000)
+BankAccount1.withdraw(500)
+print(BankAccount1.get_balance())
