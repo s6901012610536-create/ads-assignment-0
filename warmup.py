@@ -46,8 +46,4 @@ class BankAccount:
         print(self.balance)
         """Return the current balance."""
         # TODO (Commit 3): Return balance
-        
-BankAccount1 = BankAccount('jade',10000)
-BankAccount1.deposit(1000)
-BankAccount1.withdraw(200)
-BankAccount1.get_balance()
+
