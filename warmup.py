@@ -21,9 +21,8 @@ class BankAccount:
         
 
     def deposit(self, amount: float) -> bool:
-        self.amount = amount
-        if self.amount > 0:
-            self.balance += self.amount
+        if amount > 0:
+            self.balance += amount
             return True
         else:
             return False
@@ -32,9 +31,8 @@ class BankAccount:
         
 
     def withdraw(self, amount: float) -> bool:
-        self.amount = amount
-        if self.balance > 0 and self.balance >= self.amount:
-            self.balance -= self.amount
+        if 0 < amount <= self.balance:
+            self.balance -= amount
             return True
         else:
             return False
